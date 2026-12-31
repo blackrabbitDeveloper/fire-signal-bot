@@ -1,8 +1,8 @@
 {
-  "state": "On",
-  "last_check": "2026-12-30",
-  "last_action": null,
-  "last_action_date": null,
+  "state": "Off",
+  "last_check": "2026-12-31",
+  "last_action": "MONTHLY_OFF",
+  "last_action_date": "2026-12-31",
   "exit_count": 0,
   "entry_count": 0,
   "current_entry": null,
@@ -10,5 +10,5 @@
   "pre_entry_day_idx": -1,
   "pre_entry_price": 0.0,
   "last_pre_trigger_idx": -10000,
-  "day_idx": 166
+  "day_idx": 167
 }
